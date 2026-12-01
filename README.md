@@ -11,6 +11,8 @@ This fork uses the launcher 1.9 HOME service and installer tested on a third-gen
 
 To install this fork from source, use `bash launcher/install.sh --build`. The installer without that flag downloads the upstream APK. See the [launcher setup and device notes](launcher/README.md#samsung-hdmi-inputs-this-fork).
 
+For the manually configured combination of local update filtering and Netflix-only WireGuard, see the [Fire TV Cube Rethink notes](docs/FIRE-CUBE-RETHINK.md). These include the tested version, known remote-control limitations, and checks still outstanding. The installation scripts do not set up Rethink automatically.
+
 <p align="center"><b>Your TV should do what you paid for.</b><br>
 Ads, tracking and clutter out of your Fire TV. Your apps and HDMI inputs stay.</p>
 
